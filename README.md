@@ -1,6 +1,6 @@
 # Website Inkra (HTML + PHP native)
 
-## Menjalankan
+## Cara Menjalankan
 - **Laragon/XAMPP**: salin folder `inkra` ke `htdocs`/`www`, buka `http://localhost/inkra/`.
 - **PHP built-in server** (PHP 8.1+): `php -S localhost:8000` di dalam folder ini.
 
